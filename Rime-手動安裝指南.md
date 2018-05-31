@@ -26,4 +26,8 @@ bash rime-install bopomofo terra-pinyin
 bash rime-install emoji
 ```
 
-結束！
+最後用 stow 來還原設定值
+
+```bash
+stow rime
+```
